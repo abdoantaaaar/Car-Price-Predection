@@ -39,7 +39,7 @@ The workflow includes:
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```text
 Car-Price-Prediction/
@@ -200,7 +200,3 @@ notebooks/car-price-prediction.ipynb
 
 
 ---
-
-# ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
